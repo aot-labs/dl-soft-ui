@@ -1,0 +1,10 @@
+{
+  "name": "dl-soft-ui",
+  "version": "0.1.0",
+  "description": "Design and build Soft UI interfaces distilled from the DL SoftUI Dashboard template: one upper-left light source, raised and recessed sage-grey surfaces, a floating panel with an icon dock, Geist typography, light/dark themes and muted accents. Ships skills for the full system, dashboards, components, theming and design review.",
+  "author": { "name": "KietNT", "url": "https://github.com/TanNhatCMS" },
+  "homepage": "https://github.com/TanNhatCMS/dl-soft-ui",
+  "repository": "https://github.com/TanNhatCMS/dl-soft-ui",
+  "license": "MIT",
+  "keywords": ["soft-ui", "ui-design", "dashboard", "design-system", "neumorphism", "claude-code"]
+}

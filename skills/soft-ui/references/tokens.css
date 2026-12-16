@@ -1,0 +1,166 @@
+/* DL Soft UI — design tokens.
+   One upper-left light source drives every raised and recessed surface.
+   Copy this file into the target project (or map the variables onto the
+   project's own token layer) and reference variables everywhere else.
+   Never hard-code these hex values in components. */
+
+:root {
+  color-scheme: light;
+
+  /* Type — Geist variable if the project ships it, system stack otherwise. */
+  --font-ui: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Surfaces: sage-grey, never pure white. Canvas < surface < card. */
+  --canvas: #e1e5e2;
+  --surface: #ebeeeb;
+  --card: #eef1ee;
+  --control: #eef0ee;
+  --well: #e4e8e5;
+  --overlay: #f2f4f2;
+  --hover: #e4e9e6;
+  --selected: #dfe7e7;
+  --line: #ccd3ce;
+  --rim: #dee4df;
+  --control-rim: #bbc6bf;
+
+  /* Light model */
+  --face-light: #f5f7f4;
+  --face-shade: #e5e9e5;
+  --recess-light: #edf1ed;
+  --recess-shade: #dae1dc;
+  --edge-light: #fcfdfb;
+  --edge-shade: #bfcac2;
+  --bevel-shade: #cdd6cf;
+  --highlight: #ffffffe0;
+  --shade: #405a4849;
+  --overlay-shade: #1c2c2654;
+  --scrim: #1b272655;
+
+  /* Ink + accent (slate-teal). Accent is for actions and active states,
+     never for large background areas. */
+  --ink: #232b28;
+  --muted: #52605a;
+  --accent: #38586b;
+  --accent-hover: #294758;
+  --action-ink: #fff;
+  --focus-accent: #376680;
+  --focus-glow: #37668029;
+
+  /* Chart palette — muted, same family as the surfaces. */
+  --chart-main: #477184;
+  --chart-mint: #43776a;
+  --chart-violet: #74658a;
+  --chart-amber: #91693e;
+  --chart-blue: #566997;
+  --chart-green: #547849;
+
+  /* Semantic tones: tint background + deep ink of the same hue. */
+  --info-bg: #dde8ed;    --info-ink: #315369;
+  --violet-bg: #e6e1eb;  --violet-ink: #5d476c;
+  --success-bg: #dce9df; --success-ink: #325b43;
+  --warning-bg: #efe6d8; --warning-ink: #79552e;
+  --danger-bg: #efdee0;  --danger-ink: #873e4c; --danger-rim: #bc8791;
+
+  /* Surface recipes. Raised = light face, light edge top-left.
+     Recessed = shaded face, dark edge top-left. The 1px transparent
+     border carries the edge gradient (border-box) under the face
+     (padding-box); that gradient edge is what sells the softness. */
+  --edge-direction: to bottom right;
+  --raised-face: linear-gradient(148deg, var(--face-light), var(--face-shade));
+  --recessed-face: linear-gradient(148deg, var(--recess-shade), var(--recess-light));
+  --raised-border: linear-gradient(var(--edge-direction), var(--edge-light) 12%, var(--rim) 54%, var(--edge-shade) 94%);
+  --recessed-border: linear-gradient(var(--edge-direction), var(--edge-shade) 6%, var(--rim) 46%, var(--edge-light) 88%);
+  --raised-background: var(--raised-face) padding-box, var(--raised-border) border-box;
+  --recessed-background: var(--recessed-face) padding-box, var(--recessed-border) border-box;
+  --bevel-recessed: inset 1px 1px 0 var(--bevel-shade), inset -1px -1px 0 var(--edge-light);
+
+  /* Shadows always pair: shade down-right, highlight up-left. */
+  --frame-shadow: 11px 13px 24px -7px var(--shade), -9px -9px 20px -6px var(--highlight);
+  --workspace-shadow: 6px 8px 13px -5px var(--shade), -4px -4px 11px -5px var(--highlight);
+  --button-shadow: 3px 4px 6px -2px var(--shade), -2px -2px 5px -1px var(--highlight);
+  --button-hover-shadow: 4px 6px 8px -2px var(--shade), -2px -2px 6px -1px var(--highlight);
+  --well-shadow: inset 6px 7px 12px -3px var(--shade), inset -5px -5px 11px -2px var(--highlight);
+  --inset-shadow: inset 3px 4px 6px -2px var(--shade), inset -2px -2px 5px -1px var(--highlight);
+  --overlay-shadow: 12px 20px 40px -12px var(--overlay-shade);
+
+  /* Primary action face */
+  --action-face: linear-gradient(148deg, var(--accent), var(--accent-hover));
+  --action-well: linear-gradient(148deg, var(--accent-hover), var(--accent));
+  --action-light: color-mix(in srgb, var(--accent) 55%, white);
+  --action-shade: color-mix(in srgb, var(--accent-hover) 65%, black);
+
+  /* Radius scale — bigger surface, bigger radius. Never one radius everywhere. */
+  --radius-panel: clamp(22px, 2.6vw, 40px);
+  --radius-card: 20px;
+  --radius-sheet: 18px;
+  --radius-stat: 14px;
+  --radius-control: 12px;
+  --radius-input: 11px;
+  --radius-small: 10px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --fx-ease: cubic-bezier(.2, .8, .2, 1);
+  --dur-press: 160ms;
+  --dur-popover: 230ms;
+  --dur-dialog: 260ms;
+
+  accent-color: var(--accent);
+}
+
+/* Accent variants — swap accent only; surfaces stay sage. */
+:root[data-accent="cyan"]   { --accent: #32646c; --accent-hover: #244e56; }
+:root[data-accent="violet"] { --accent: #5c4e78; --accent-hover: #483b63; }
+
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --canvas: #111110;
+    --surface: #191b1b;
+    --card: #242729;
+    --control: #25282a;
+    --well: #151616;
+    --overlay: #25292c;
+    --hover: #2b3238;
+    --selected: #252f3a;
+    --line: #34414d;
+    --rim: #334658;
+    --control-rim: #526d8a;
+    --face-light: #282c2f;
+    --face-shade: #1e2020;
+    --recess-light: #1a1d20;
+    --recess-shade: #111212;
+    --edge-light: #4a637c;
+    --edge-shade: #121516;
+    --bevel-shade: #1a2229;
+    --highlight: #8bb8ea32;
+    --shade: #030405dc;
+    --overlay-shade: #05080bcc;
+    --scrim: #080a0cbd;
+    --ink: #e7edf5;
+    --muted: #a5b3c1;
+    --accent: #77a9ea;
+    --accent-hover: #568dcc;
+    --action-ink: #101922;
+    --action-face: linear-gradient(148deg, color-mix(in srgb, var(--accent) 72%, white), var(--accent) 45%, var(--accent-hover));
+    --focus-accent: #94bbef;
+    --focus-glow: #94bbef38;
+    --chart-main: #81b2ec;
+    --chart-mint: #89beb1;
+    --chart-violet: #c4b1d2;
+    --chart-amber: #d5ae83;
+    --chart-blue: #9db7d6;
+    --chart-green: #a5c18b;
+    --info-bg: #25313d;    --info-ink: #9abcf3;
+    --violet-bg: #382d43;  --violet-ink: #e4d2f2;
+    --success-bg: #253b32; --success-ink: #bfe1ce;
+    --warning-bg: #40382e; --warning-ink: #eddac4;
+    --danger-bg: #442b30;  --danger-ink: #f6c5cb; --danger-rim: #98626d;
+  }
+  :root[data-theme="dark"][data-accent="cyan"]   { --accent: #a4d2d2; --accent-hover: #bde6e4; }
+  :root[data-theme="dark"][data-accent="violet"] { --accent: #cbbee5; --accent-hover: #dfd4f0; }
+}
+
+@media (forced-colors: active) {
+  :root { --rim: CanvasText; --line: CanvasText; }
+}

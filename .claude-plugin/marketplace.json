@@ -1,0 +1,12 @@
+{
+  "name": "dl-soft-ui",
+  "owner": { "name": "TanNhatCMS", "url": "https://github.com/TanNhatCMS" },
+  "metadata": { "description": "Marketplace for the DL Soft UI design plugin." },
+  "plugins": [
+    {
+      "name": "dl-soft-ui",
+      "source": "./",
+      "description": "Soft UI design skills distilled from the DL SoftUI Dashboard template: raised/recessed surfaces under one light source, floating panel + icon dock, light/dark themes, components and review checklists."
+    }
+  ]
+}
