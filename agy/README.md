@@ -1,7 +1,8 @@
 # DL Soft UI for Antigravity
 
 The Antigravity build of **DL Soft UI**: design skills distilled from
-the DL SoftUI Dashboard template — raised/recessed surfaces under one
+the DL SoftUI Dashboard template (original UI design by
+[drakele.com](https://drakele.com)) — raised/recessed surfaces under one
 upper-left light source, a floating panel with an icon dock, sage
 palette, Geist typography, light/dark themes with slate/cyan/violet
 accents.

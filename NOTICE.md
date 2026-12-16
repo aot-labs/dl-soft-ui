@@ -1,8 +1,10 @@
 # Notice
 
 This plugin distills the design language of the **DL SoftUI Dashboard**
-template supplied by the plugin author (a sales dashboard with orders,
-inventory, customers, purchasing and reports). It does **not** redistribute
+template (a sales dashboard with orders, inventory, customers, purchasing
+and reports). The original UI design is by **drakele.com**
+(https://drakele.com); this plugin is an independent distillation of that
+design language into agent skills, not an official drakele.com product. It does **not** redistribute
 the template itself: no product photos, people photos, demo data or template
 JavaScript are included. What is carried over is the design system — color
 tokens, the raised/recessed surface model, radii, typography scale, component

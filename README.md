@@ -1,7 +1,8 @@
 # DL Soft UI
 
 Plugin thiết kế giao diện **Soft UI** cho Claude Code, Codex và Google
-Antigravity, chưng cất từ mẫu **DL SoftUI Dashboard**: bề mặt nổi (raised)
+Antigravity, chưng cất từ mẫu **DL SoftUI Dashboard** — thiết kế UI gốc
+của **[drakele.com](https://drakele.com)**: bề mặt nổi (raised)
 và bề mặt lõm (recessed) dưới **một nguồn sáng duy nhất ở góc trên-trái**,
 trên nền canvas xám-xanh sage, panel nổi với dock icon dọc, rail submenu
 lõm, ô tìm kiếm lõm, chữ Geist, theme sáng/tối và accent slate/cyan/violet
@@ -104,6 +105,12 @@ sang `agy/skills/`; `node scripts/validate.mjs` kiểm tra cả ba nền tảng
   số tabular.
 - Dark mode là palette riêng (viền xanh-xám, accent sáng hơn);
   `prefers-reduced-motion` và `forced-colors` được xử lý sẵn.
+
+## Ghi công
+
+Thiết kế UI gốc: **[drakele.com](https://drakele.com)**. Plugin này là
+bản chưng cất độc lập hệ thống thiết kế đó thành skills cho coding agent,
+không phải sản phẩm chính thức của drakele.com.
 
 ## License
 

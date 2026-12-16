@@ -1,7 +1,8 @@
 # DL Soft UI — design system
 
 Distilled from the DL SoftUI Dashboard template (sales dashboard: overview,
-orders, catalog/inventory, customers, administration, login). This file is
+orders, catalog/inventory, customers, administration, login). Original UI
+design by drakele.com (https://drakele.com). This file is
 the *why*; `tokens.css` is the values, `components.css` is the recipes,
 `patterns.md` is page composition.
 

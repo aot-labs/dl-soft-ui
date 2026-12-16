@@ -14,7 +14,8 @@ description: >-
 
 # Soft UI
 
-Build interfaces that look like the DL SoftUI Dashboard: calm, dense,
+Build interfaces that look like the DL SoftUI Dashboard (original UI
+design by drakele.com): calm, dense,
 softly sculpted. The whole system follows from one idea — **one
 upper-left light source** — so raised things catch light on their
 top-left edge and cast a paired shade/highlight shadow, while recessed
