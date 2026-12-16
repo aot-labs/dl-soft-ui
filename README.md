@@ -14,6 +14,22 @@ màu, mô hình sáng/nổi/lõm, thang bo góc, thang chữ, pattern component 
 nhịp chuyển động, viết lại thành skills + CSS tham chiếu + một trang
 starter chạy được. Xem `NOTICE.md` về nguồn gốc và giấy phép.
 
+## Demo
+
+Trang starter đi kèm skill `soft-ui`
+(`skills/soft-ui/assets/starter/index.html`), dữ liệu demo tự chế —
+theme sáng:
+
+![DL Soft UI demo — theme sáng](docs/images/demo-light.png)
+
+Theme tối:
+
+![DL Soft UI demo — theme tối](docs/images/demo-dark.png)
+
+Mobile (dock chuyển thành pill ở đáy màn hình):
+
+<img src="docs/images/demo-mobile.png" alt="DL Soft UI demo — mobile" width="320">
+
 ## Skills
 
 | Skill | Việc |
