@@ -33,7 +33,7 @@ chuẩn `skills/soft-ui/scripts/check-soft-ui.mjs`.
 ### Claude Code
 
 ```text
-/plugin marketplace add TanNhatCMS/dl-soft-ui
+/plugin marketplace add aot-labs/dl-soft-ui
 /plugin install dl-soft-ui@dl-soft-ui
 ```
 
@@ -43,7 +43,7 @@ Dùng: `/soft-ui làm trang dashboard quản lý đơn hàng`, hoặc cứ mô t
 ### Codex
 
 ```text
-codex plugin marketplace add TanNhatCMS/dl-soft-ui
+codex plugin marketplace add aot-labs/dl-soft-ui
 codex plugin add dl-soft-ui@dl-soft-ui
 ```
 
@@ -54,7 +54,7 @@ Codex không có slash command theo plugin; gọi skill bằng `$soft-ui`
 ### Google Antigravity
 
 ```text
-agy plugin install https://github.com/TanNhatCMS/dl-soft-ui
+agy plugin install https://github.com/aot-labs/dl-soft-ui
 ```
 
 Bản Antigravity nằm ở thư mục `agy/` (chi tiết: `agy/README.md`).

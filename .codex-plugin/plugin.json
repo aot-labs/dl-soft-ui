@@ -6,8 +6,8 @@
     "name": "KietNT",
     "url": "https://github.com/TanNhatCMS"
   },
-  "homepage": "https://github.com/TanNhatCMS/dl-soft-ui",
-  "repository": "https://github.com/TanNhatCMS/dl-soft-ui",
+  "homepage": "https://github.com/aot-labs/dl-soft-ui",
+  "repository": "https://github.com/aot-labs/dl-soft-ui",
   "license": "MIT",
   "keywords": [
     "soft-ui",
@@ -23,6 +23,6 @@
     "shortDescription": "Soft UI design system skills: raised/recessed surfaces, floating panel, icon dock, light/dark themes",
     "developerName": "TanNhatCMS",
     "category": "Design",
-    "websiteURL": "https://github.com/TanNhatCMS/dl-soft-ui"
+    "websiteURL": "https://github.com/aot-labs/dl-soft-ui"
   }
 }

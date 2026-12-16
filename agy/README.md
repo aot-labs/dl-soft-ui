@@ -10,13 +10,13 @@ accents.
 ## Install
 
 ```text
-agy plugin install https://github.com/TanNhatCMS/dl-soft-ui
+agy plugin install https://github.com/aot-labs/dl-soft-ui
 ```
 
 Or clone the repo and point Antigravity at this directory (`agy/`):
 
 ```text
-git clone https://github.com/TanNhatCMS/dl-soft-ui
+git clone https://github.com/aot-labs/dl-soft-ui
 agy plugin install ./dl-soft-ui/agy
 ```
 
